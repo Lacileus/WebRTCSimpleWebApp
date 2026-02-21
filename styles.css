@@ -1,0 +1,82 @@
+
+body {
+    /*display: flex;*/
+    /*width: 100%;*/
+    /*background-color: lightslategray;*/
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 40px;
+}
+
+.videos {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+video {
+    min-width: 100%;
+    height: auto;
+}
+
+.video-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 640px;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+}
+
+.buttons {
+    display: flex;
+    gap: 24px;
+}
+
+.buttons button {
+    width: 150px;
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 100px;
+    background-color: transparent;
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+    font-size: 20px;
+    font-family: sans-serif;
+    transition: all 0.3s;
+}
+
+.buttons button:hover:enabled {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+#hangup-button:enabled {
+    color: crimson;
+    border-color: crimson;
+}
+
+#hangup-button:hover:enabled {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 15px -3px rgb(220 20 60 / 0.15), 0 4px 6px -4px rgb(220 20 60 / 0.15);
+}
+
+h1 {
+    font-family: sans-serif;
+}
+
+@media (max-width: 1400px) {
+    .videos {
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+    }
+}
